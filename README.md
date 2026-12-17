@@ -49,6 +49,15 @@ CHOZA/
 2. Fill the connection values in `api/load.php` (`$mysql_user`, `$mysql_password`, `$mysql_host`, ...). Do not commit real credentials.
 3. Serve the `api/` folder with any PHP server, for example `php -S localhost:8000 -t api`.
 
+## Large files (Git LFS)
+
+Videos (`*.wmv`, `*.mp4`) are stored with [Git LFS](https://git-lfs.com) because they exceed GitHub's 100 MB per-file limit. Install it once before cloning so the real files are downloaded instead of pointer files:
+
+```bash
+git lfs install
+git clone https://github.com/AndrewJey/CHOZA-UTN-ANDROID.git
+```
+
 ## Not tracked
 
-See [`.gitignore`](.gitignore): build output (`bin/`, `obj/`, `.vs/`), OS metadata, and the course video `.wmv` (148 MB, above GitHub's 100 MB per-file limit).
+See [`.gitignore`](.gitignore): build output (`bin/`, `obj/`, `.vs/`) and OS/editor metadata.
